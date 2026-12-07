@@ -2,6 +2,8 @@
 
 Portfólio de **Antonio Junior**: desenvolvimento web, apps, IA e arquitetura multi-agente.
 
+**[→ Ver site ao vivo](https://ajrdevtec.vercel.app)**
+
 Ao abrir o site, o Claude Code recebe um prompt, monta um squad de subagentes em panes (ui-designer, rag-researcher, frontend, qa-reviewer) e eles constroem o portfólio ao vivo: trocam mensagens, montam as seções em paralelo e marcam cada seção pronta com um raio. `Esc` pula a intro; "Replay Intro" na navbar assiste de novo.
 
 ## Stack
